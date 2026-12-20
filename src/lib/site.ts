@@ -1,7 +1,8 @@
 export const site = {
   name: "MD Unique Global",
   tagline: "Elevating exports",
-  url: "https://www.mduniqueglobal.com",
+  /** Vercel sets this to the live production address, including a custom domain once one is connected. */
+  url: process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://www.mduniqueglobal.com",
   description: "Compostable bagasse tableware and food packaging: meal trays, plates, bowls, clamshells, containers and cups.",
   /** International format, digits only. */
   whatsappNumber: "917500550037",
