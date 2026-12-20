@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} – ${site.tagline}`, template: `%s – ${site.name}` },
   description: site.description,
+  verification: { google: "F_t3B0x-5lYY1m7RCtMfnkTnJhwl-dg6_6j5um0Q66o" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
