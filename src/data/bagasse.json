@@ -1,0 +1,612 @@
+{
+  "parentCategory": "Bagasse",
+  "groups": [
+    {
+      "id": "G1",
+      "category": "Meal Trays with Lids",
+      "label": "5CP Takeaway Meal Tray with Lid",
+      "images": [
+        5,
+        41,
+        3
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "5 compartment",
+          "size": "11.8 × 9.5 in",
+          "depth": "35 mm"
+        }
+      ],
+      "description": "A full-meal tray with its own flat lid, made for tiffin services, cloud kitchens and office lunches. The long section takes rice or breads, the smaller ones keep curries and sides apart, and the little centre well holds a dip or pickle. Fill it, close it and send it out as one neat parcel."
+    },
+    {
+      "id": "G2",
+      "category": "Meal Trays with Lids",
+      "label": "3CP Takeaway Meal Tray with Lid",
+      "images": [
+        6,
+        4
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "3 compartment",
+          "size": "9.5 × 8 in",
+          "depth": "35 mm"
+        }
+      ],
+      "description": "A compact meal box with a lid shaped to match the tray, so every section has its own cover. One large space holds the main and two smaller ones take the sides. It is an easy choice for combo meals, takeaway counters and food delivery."
+    },
+    {
+      "id": "G3",
+      "category": "Compartment Trays",
+      "label": "6CP Meal Tray",
+      "images": [
+        11,
+        44
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "6 compartment",
+          "size": "12 × 9 in",
+          "depth": "33 mm"
+        }
+      ],
+      "description": "Six separate sections for a complete thali-style meal. Gravies, dry dishes, salad and dessert each stay in their own place, which makes serving quick and plates look orderly. A good fit for buffets, canteens, temple and community meals, and institutional catering."
+    },
+    {
+      "id": "G4",
+      "category": "Compartment Trays",
+      "label": "5CP Meal Tray",
+      "images": [
+        65,
+        27
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "5 compartment",
+          "size": "11.6 × 8.9 in",
+          "depth": "35 mm"
+        }
+      ],
+      "description": "A practical five-section tray with a long space for rotis or rice and four smaller wells for dal, vegetables and accompaniments. The deep walls keep each dish where it was served. Use it for staff meals, catering, events and everyday lunch service."
+    },
+    {
+      "id": "G5",
+      "category": "Compartment Trays",
+      "label": "4CP Meal Tray",
+      "images": [
+        14,
+        39
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "4 compartment",
+          "size": "11.5 × 9.2 in",
+          "depth": "33 mm"
+        }
+      ],
+      "description": "A wide main section with three side wells gives the hero dish plenty of room while the sides stay separate. It works well for combo meals, canteen counters and catered lunches, where food needs to be plated fast and carried to the table without mixing."
+    },
+    {
+      "id": "G6",
+      "category": "Compartment Trays",
+      "label": "2CP Appetizers Tray",
+      "images": [
+        18,
+        7
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "2 compartment",
+          "size": "8 × 4 in",
+          "depth": "32 mm"
+        }
+      ],
+      "description": "A narrow two-part tray that keeps a dip or sauce apart from fries, nachos or bites, so everything stays crisp. Its slim shape is easy to hold in one hand, which suits cafes, food stalls, cinema counters and party snacks."
+    },
+    {
+      "id": "G7",
+      "category": "Serving Trays",
+      "label": "Appetizers Tray",
+      "images": [
+        60
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "Single",
+          "size": "8 × 3 in",
+          "depth": "30 mm"
+        }
+      ],
+      "description": "A slim, long tray that lines food up neatly for serving. Use it for sushi, starters, canapés and finger food at cafes, counters and parties. It takes little space on the table, so several varieties can be laid out side by side."
+    },
+    {
+      "id": "G21",
+      "category": "Serving Trays",
+      "label": "5 Inch Square Serving Tray",
+      "images": [
+        46,
+        28
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "Square",
+          "size": "5.4 × 5.4 in",
+          "depth": "21 mm"
+        }
+      ],
+      "description": "A low square tray with a flat base for snacks, desserts and single portions. The clean shape looks good on a counter or buffet and sits easily alongside drinks. Handy for sweet shops, bakeries, tasting events and quick snack service."
+    },
+    {
+      "id": "G22",
+      "category": "Serving Trays",
+      "label": "Triangle Tray",
+      "images": [
+        36,
+        25
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "Triangle",
+          "size": "5 × 4.5 in",
+          "depth": "10 mm"
+        }
+      ],
+      "description": "A slice-shaped tray made to fit a single wedge of pizza, a sandwich or a pastry. It is easy to hand over and hold while standing, which suits food stalls, bakeries, fairs and parties where guests eat on the move."
+    },
+    {
+      "id": "G8",
+      "category": "Plates & Platters",
+      "label": "11 Inch 4CP Round Plate",
+      "images": [
+        34,
+        10
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "11 in",
+          "size": "11 in diameter",
+          "depth": "25.5 mm"
+        }
+      ],
+      "description": "A large plate with a wide space for bread and three smaller sections for curries, vegetables and salad. It has room for a full, generous meal without items running into each other. Well suited to weddings, functions and catered dinners."
+    },
+    {
+      "id": "G9",
+      "category": "Plates & Platters",
+      "label": "9 Inch 3CP Round Plate",
+      "images": [
+        21,
+        57
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "9 in",
+          "size": "9 in diameter",
+          "depth": "18 mm"
+        }
+      ],
+      "description": "A three-section plate for everyday meals and parties, with one large portion and two smaller ones. It keeps rice, curry and sides tidy, stacks neatly on a serving counter and can be cleared away without washing up."
+    },
+    {
+      "id": "G10",
+      "category": "Plates & Platters",
+      "label": "Round Plate",
+      "images": [
+        43,
+        51,
+        47
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "5 in",
+          "size": "5 in diameter",
+          "depth": "18 mm"
+        },
+        {
+          "label": "6 in",
+          "size": "6 in diameter",
+          "depth": "18 mm"
+        },
+        {
+          "label": "7 in",
+          "size": "7 in diameter",
+          "depth": "19.5 mm"
+        },
+        {
+          "label": "9 in",
+          "size": "9 in diameter",
+          "depth": "21 mm"
+        },
+        {
+          "label": "10 in",
+          "size": "10 in diameter",
+          "depth": "22 mm"
+        }
+      ],
+      "description": "A classic plain plate with a raised rim, offered in five sizes from a small dessert plate to a full dinner plate. Pick one size for a single counter or mix them for a whole event, from starters and cake through to the main course."
+    },
+    {
+      "id": "G11",
+      "category": "Plates & Platters",
+      "label": "9CP Meal Tray",
+      "images": [
+        64,
+        49
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "9 compartment",
+          "size": "13.8 in diameter",
+          "depth": "27 mm"
+        }
+      ],
+      "description": "A complete thali on a single plate. The centre holds rice or bread, the surrounding sections take curries, sides and sweets, and there is even a seat for a small cup. Made for weddings, festivals, large gatherings and catering where one plate has to carry the whole meal."
+    },
+    {
+      "id": "G12",
+      "category": "Plates & Platters",
+      "label": "9 Inch 6CP Round Plate",
+      "images": [
+        13,
+        26
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "9 in",
+          "size": "9 in diameter",
+          "depth": "23 mm"
+        }
+      ],
+      "description": "A round sharing platter with a dip well in the middle and five sections around it. It presents starters, chaat and snack selections attractively, with each item kept apart. A nice choice for restaurants, parties and tasting platters."
+    },
+    {
+      "id": "G13",
+      "category": "Plates & Platters",
+      "label": "9 Inch 5CP Half Plate",
+      "images": [
+        1,
+        68
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "Half round",
+          "size": "9.5 × 5 in",
+          "depth": "23 mm"
+        }
+      ],
+      "description": "A half-moon platter with its own dip well, sized for tasting portions and starter service. The curved shape places neatly beside a main plate or two together on a table. Good for momos, rolls, kebabs and snack combos."
+    },
+    {
+      "id": "G14",
+      "category": "Clamshell Boxes",
+      "label": "9x6 Clamshell",
+      "images": [
+        17,
+        22,
+        50
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "9 × 6",
+          "size": "9 × 6 in",
+          "depth": "50 mm"
+        }
+      ],
+      "description": "A rectangular hinged box with smooth sides that snaps shut for carrying. Lid and base are one piece, so there is nothing to match up during a rush. Use it for rice and grills, sandwiches, rolls and other takeaway orders."
+    },
+    {
+      "id": "G15",
+      "category": "Clamshell Boxes",
+      "label": "8x8 3CP Clamshell",
+      "images": [
+        61,
+        20,
+        37,
+        58
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "8 × 8",
+          "size": "8 × 8 in",
+          "depth": "47 mm"
+        }
+      ],
+      "description": "A hinged takeaway box with three sections, ribbed walls and locking tabs, so a main and two sides travel without mixing. Lid and base are one piece for quick packing. A dependable option for delivery kitchens, restaurants and meal services."
+    },
+    {
+      "id": "G16",
+      "category": "Clamshell Boxes",
+      "label": "8x8 Clamshell",
+      "images": [
+        63,
+        55,
+        37,
+        58
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "8 × 8",
+          "size": "8 × 8 in",
+          "depth": "47 mm"
+        }
+      ],
+      "description": "A roomy single-compartment hinged box with ribbed walls for strength and tabs that lock the lid. It holds burgers with sides, noodles, rice meals or large snack portions, and closes securely for takeaway and delivery."
+    },
+    {
+      "id": "G17",
+      "category": "Clamshell Boxes",
+      "label": "6x6 Clamshell",
+      "images": [
+        59,
+        56
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "6 × 6",
+          "size": "6 × 6 in",
+          "depth": "50 mm"
+        }
+      ],
+      "description": "A small, deep hinged box that wraps a burger, a slice of cake, snacks or a single serving. It opens into its own little plate and closes again to carry, which makes it useful for quick-service counters, bakeries and food stalls."
+    },
+    {
+      "id": "G18",
+      "category": "Food Containers",
+      "label": "Rectangular Takeaway Container with Lid",
+      "images": [
+        62,
+        9,
+        54
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "500 ml",
+          "size": "7.1 × 5.6 in",
+          "depth": "42.6 mm",
+          "volume": "500 ml"
+        },
+        {
+          "label": "750 ml",
+          "size": "7.7 × 6.3 in",
+          "depth": "53.6 mm",
+          "volume": "750 ml"
+        },
+        {
+          "label": "1000 ml",
+          "size": "7.7 × 6.3 in",
+          "depth": "70.6 mm",
+          "volume": "1000 ml"
+        }
+      ],
+      "description": "A deep container with a matching lid for rice, curries, biryani and noodles. It comes in three capacities, so portions can be matched to the order, from a single meal to a generous share. Built for takeaway, delivery and meal prep."
+    },
+    {
+      "id": "G19",
+      "category": "Food Containers",
+      "label": "Container",
+      "images": [
+        2,
+        23,
+        24
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "250 ml",
+          "size": "6.2 × 4.2 in",
+          "depth": "33 mm",
+          "volume": "250 ml"
+        },
+        {
+          "label": "500 ml",
+          "size": "7.5 × 5.2 in",
+          "depth": "45 mm",
+          "volume": "500 ml"
+        }
+      ],
+      "description": "An open-top rectangular container in two sizes for pasta, noodles, salads and sides. The deep, straight shape is easy to fill and stacks neatly behind the counter. Choose the smaller size for sides and the larger for a full portion."
+    },
+    {
+      "id": "G20",
+      "category": "Food Containers",
+      "label": "125 ml Square Dona",
+      "images": [
+        12,
+        52,
+        28
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "125 ml",
+          "size": "4 × 4 in",
+          "depth": "26 mm",
+          "volume": "125 ml"
+        }
+      ],
+      "description": "A small square bowl for sweets, chutneys, dips and tasting portions. It is the classic dona in a tidier shape that sits flat and stacks well. Useful for sweet counters, prasad distribution, buffets and as an extra on a meal plate."
+    },
+    {
+      "id": "G23",
+      "category": "Bowls",
+      "label": "Round Takeaway Bowl with PET Lid",
+      "images": [
+        30,
+        42
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "750 ml",
+          "size": "8.3 in diameter",
+          "depth": "47.9 mm",
+          "volume": "750 ml"
+        },
+        {
+          "label": "1000 ml",
+          "size": "8.3 in diameter",
+          "depth": "58.9 mm",
+          "volume": "1000 ml"
+        }
+      ],
+      "description": "A wide bowl with a clear snap-on lid, so salads, pasta and rice bowls stay on show while they travel. It comes in two capacities and suits cafes, cloud kitchens and delivery menus. The bowl is bagasse and the lid is PET."
+    },
+    {
+      "id": "G24",
+      "category": "Bowls",
+      "label": "Hexa Bowl",
+      "images": [
+        32,
+        35,
+        48,
+        67
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "180 ml",
+          "size": "4 in diameter",
+          "depth": "40 mm",
+          "volume": "180 ml"
+        },
+        {
+          "label": "360 ml",
+          "size": "5.2 in diameter",
+          "depth": "43 mm",
+          "volume": "360 ml"
+        }
+      ],
+      "description": "A six-sided bowl with a crisp, faceted look that makes simple food feel special. Serve desserts, salads, fruit, starters or street snacks in it. Two sizes cover everything from a sweet portion to a fuller serving at parties and events."
+    },
+    {
+      "id": "G25",
+      "category": "Bowls",
+      "label": "Hexa Plate",
+      "images": [
+        29,
+        33,
+        53,
+        8
+      ],
+      "range": "Utility Lite",
+      "variants": [
+        {
+          "label": "6 in",
+          "size": "6 in",
+          "depth": "20 mm"
+        },
+        {
+          "label": "7 in",
+          "size": "7 in",
+          "depth": "20 mm"
+        }
+      ],
+      "description": "A six-sided plate with faceted walls that frames cakes, fruit and snacks beautifully. It is a smart alternative to a plain round plate for celebrations, dessert counters and launches, and comes in two sizes for small and larger helpings."
+    },
+    {
+      "id": "G29",
+      "category": "Bowls",
+      "label": "Round Bowl",
+      "images": [
+        31
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "750 ml",
+          "size": "8.3 in diameter",
+          "depth": "47.9 mm",
+          "volume": "750 ml"
+        },
+        {
+          "label": "1000 ml",
+          "size": "8.3 in diameter",
+          "depth": "58.9 mm",
+          "volume": "1000 ml"
+        }
+      ],
+      "description": "A wide, shallow bowl that gives salads, desserts and mains room to be seen. Food is easy to toss and eat straight from it. It comes in two generous capacities for restaurants, catering and takeaway menus."
+    },
+    {
+      "id": "G30",
+      "category": "Bowls",
+      "label": "230 ml Round Bowl",
+      "images": [
+        45
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "230 ml",
+          "size": "5.25 in diameter",
+          "depth": "39 mm",
+          "volume": "230 ml"
+        }
+      ],
+      "description": "A small bowl with a reinforced base that sits steadily when served. It is a comfortable single portion for soup, dal, raita or dessert, and works well beside a plate or tray as part of a full meal."
+    },
+    {
+      "id": "G26",
+      "category": "Cups",
+      "label": "250 ml Glass with Cup Lid",
+      "images": [
+        15,
+        19,
+        16
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "250 ml",
+          "size": "3 in diameter",
+          "depth": "90 mm",
+          "volume": "250 ml"
+        }
+      ],
+      "description": "A ribbed cup that is comfortable to hold, paired with a matching sip-through lid. Serve tea, coffee or cold drinks at cafes, offices and events, or hand them out to go. The fluted sides give it a warm, natural look."
+    },
+    {
+      "id": "G27",
+      "category": "Cups",
+      "label": "180 ml Round Bowl",
+      "images": [
+        40
+      ],
+      "range": "Performance",
+      "variants": [
+        {
+          "label": "180 ml",
+          "size": "4.2 in diameter",
+          "depth": "40 mm",
+          "volume": "180 ml"
+        }
+      ],
+      "description": "A little bowl for dips, nuts, sweets and tasting portions. It is light, easy to set out in numbers and handy at parties, sweet counters and sampling tables, or as the extra cup of chutney beside a main plate."
+    }
+  ],
+  "ranges": {
+    "Performance": "100% oil and grease resistant, lab tested.",
+    "Utility Lite": "For non-oily and dry food."
+  }
+}
